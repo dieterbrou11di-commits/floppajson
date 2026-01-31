@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "games": [
+    {
+      "title": "Five Nights at Floppa",
+      "appId": 1878740,
+      "imageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1878740/header.jpg",
+      "platforms": ["win"],
+      "exe": "Floppa.exe",
+      "releases": [
+        {
+          "title": "GameFabrique v1.0",
+          "size": 104857600,
+          "links": ["https://gamefabrique.com/download/five-nights-at-floppa-direct-link-if-possible"],
+          "onlineFix": false
+        }
+      ]
+    }
+  ]
+}
